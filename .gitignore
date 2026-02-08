@@ -1,0 +1,21 @@
+*.pdf
+*.zip
+*.txt
+*.py
+!.qoder/
+!.idea/
+!main.py
+!Makefile
+!requirements.txt
+!src/
+!data/
+!models/
+!tests/
+!AutoML-AutoDL-Book-Notes/
+!Practical-MLOps-Book-Overview.md
+!lean-mlops-project/
+# Ignore DVC cache but keep pointers
+.dvc/cache
+/data/*
+!/data/*.dvc
+!/data/.gitignore

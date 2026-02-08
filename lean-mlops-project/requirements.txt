@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+mlflow
+optuna
+fastapi
+uvicorn
+pytest
+pylint
+black
+dvc
+boto3
