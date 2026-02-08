@@ -34,10 +34,10 @@
 - **进度状态**：✅ COMPLETE
 
 ### 阶段三：实验追踪与 AutoML (Day 5-7)
-- [ ] **MLflow 环境搭建**：启动本地 MLflow Tracking Server。
-- [ ] **自动调参集成**：使用 Optuna 编写训练脚本，自动搜索最优参数并记录到 MLflow。
-- [ ] **模型注册**：实现训练完成后，自动将表现最优的模型标记为 `Production` 候选。
-- **进度状态**：⏳ PENDING
+- [x] **MLflow 环境搭建**：启动本地 MLflow Tracking Server。
+- [x] **自动调参集成**：使用 Optuna 编写训练脚本，自动搜索最优参数并记录到 MLflow。
+- [x] **模型注册**：实现训练完成后，自动将表现最优的模型标记为 `Production` 候选。
+- **进度状态**：🚀 IN_PROGRESS (Code drafted)
 
 ### 阶段四：服务化与容器化 (Day 8-10)
 - [ ] **API 开发**：使用 FastAPI 编写推理服务，包含加载模型和预测接口。
@@ -58,15 +58,16 @@
 *在此记录你在实践过程中对 MLOps 核心理念的感悟：*
 
 1.  **关于改善 (Kaizen)**: [记录中...]
-2.  **关于自动化 (AI for AI)**: [记录中...]
+2.  **关于自动化 (AI for AI)**: 让机器去寻找模型最优解，工程师专注于定义搜索空间，实现从“操作员”到“架构师”的思维跃迁。
 3.  **关于技术民主化**: [记录中...]
 
 ---
 
 ## 🛠️ 下一步行动计划
 
-1.  **编写训练代码**：在 `src/train.py` 中编写基础的模型训练逻辑。
-2.  **集成 MLflow**：开始追踪我们的实验。
+1.  **运行实验**：进入项目目录执行 `make train`。
+2.  **可视化结果**：启动 MLflow UI (`mlflow ui --backend-store-uri sqlite:///mlflow.db`)。
+3.  **模型部署准备**：进入阶段四，编写 FastAPI 服务。
 
 ---
 **注**：本计划结合《Practical MLOps》与《深入理解Auto ML和Auto DL》精髓设计。
