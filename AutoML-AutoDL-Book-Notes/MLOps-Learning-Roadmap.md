@@ -37,7 +37,7 @@
 - [x] **MLflow 环境搭建**：启动本地 MLflow Tracking Server。
 - [x] **自动调参集成**：使用 Optuna 编写训练脚本，自动搜索最优参数并记录到 MLflow。
 - [x] **模型注册**：实现训练完成后，自动将表现最优的模型标记为 `Production` 候选。
-- **进度状态**：🚀 IN_PROGRESS (Code drafted)
+- **进度状态**：✅ COMPLETE (All trials finished & Model registered)
 
 ### 阶段四：服务化与容器化 (Day 8-10)
 - [ ] **API 开发**：使用 FastAPI 编写推理服务，包含加载模型和预测接口。
@@ -65,9 +65,9 @@
 
 ## 🛠️ 下一步行动计划
 
-1.  **运行实验**：进入项目目录执行 `make train`。
-2.  **可视化结果**：启动 MLflow UI (`mlflow ui --backend-store-uri sqlite:///mlflow.db`)。
-3.  **模型部署准备**：进入阶段四，编写 FastAPI 服务。
+1.  **服务化开发**：在 `src/main.py` 中编写 FastAPI 推理服务。
+2.  **镜像烘焙**：编写 `Dockerfile` 并验证本地运行。
+3.  **模型拉取逻辑**：实现从 MLflow Model Registry 自动加载最新生产模型。
 
 ---
 **注**：本计划结合《Practical MLOps》与《深入理解Auto ML和Auto DL》精髓设计。

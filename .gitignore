@@ -19,3 +19,4 @@
 /data/*
 !/data/*.dvc
 !/data/.gitignore
+/.qoder/skills/mlops-tech-writer/SKILL.md
